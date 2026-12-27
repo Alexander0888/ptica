@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1120">
+<title>Ночной полёт · Цим Ша Цуй</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+html,body,canvas{margin:0;width:100%;height:100%;overflow:hidden;background:#080f20;color:#f8f7f3;font:15px -apple-system,BlinkMacSystemFont,system-ui,sans-serif;display:block}
+#loading{position:fixed;z-index:1;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:4.7vw 6vw 4vh;background:#0b1120;isolation:isolate}
+#loading img,#loading::before{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+#loading::before{content:"";background:linear-gradient(180deg,#070e1b22 15%,#070e1b44 38%,#060d1abf 72%,#060d1af5);z-index:-1}
+#loading h1{margin:.19em 0 .5em;letter-spacing:-.048em;line-height:1.06;font-size:clamp(34px,min(7.6vw,10vh),100px);font-weight:540}
+#loading b{color:#ffcf9e;font-size:clamp(11px,1.2vw,16px);letter-spacing:.22em;font-weight:540}
+#loading .track{width:min(80vw,320px);height:2px;background:#ffffff32;overflow:hidden}
+#loading .track div{height:100%;background:#ffcf9e;transform-origin:0 0;transform:scaleX(.025);transition:transform .1s linear}
+#loading small{margin-top:clamp(20px,8vh,92px);color:#bec5cf;font-size:clamp(10px,1vw,12px);line-height:1.5}
+#loading a{color:inherit;text-underline-offset:2px}
+#loading[hidden]{display:none}
+</style></head>
+<body><div id="loading" role="status">
+<img src="./arrival.jpg" alt="">
+<b>尖沙咀 &nbsp; TSIM SHA TSUI</b>
+<h1>Ночной Гонконг</h1>
+<div class="track" aria-label="Загрузка Цим Ша Цуй" role="progressbar"><div id="meter"></div></div>
+<small>© HKSAR Government · Lands Department · CSDI Portal · DATA.GOV.HK<br><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors · ODbL</a> · Mapzen Terrain</small></div>
+<script type="module" src="./src/main.js"></script></body>
+</html>

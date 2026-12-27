@@ -1,0 +1,16 @@
+node_modules/
+dist/
+data/
+previews/
+checkpoints/
+Ptica.html
+Ptica.html.tmp
+RESUME.md
+README.local.md
+.env
+.env.*
+*.log
+*.pending
+playwright-report/
+.DS_Store
+__pycache__/

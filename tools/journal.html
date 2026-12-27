@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Как строился Цим Ша Цуй · Птица</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#ffcd97;--ink:#f4f4f5}
+body{margin:0;background:#0a101b;color:var(--ink);font:15px/1.4 -apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+main{margin:auto;width:min(93vw,1320px);padding:0 0 12px}
+header,.caption,nav,.controls,footer{display:flex;align-items:center}
+header{justify-content:space-between;gap:8px;min-height:66px}
+nav{gap:24px}
+a,button{color:inherit;text-decoration:none;font:inherit;cursor:pointer}
+nav a:hover,footer a:hover{color:var(--gold)}
+h1,h2,p{margin:0}
+h1{font-size:17px;font-weight:570;letter-spacing:-.02em}
+h1 b{font-size:15px;letter-spacing:.17em;color:var(--gold);margin-right:1.15em}
+nav a:last-child{color:var(--gold)}
+.view{position:relative;overflow:hidden;background:#040912;border-radius:7px}
+#screen{display:block;width:100%;height:clamp(285px,calc(100svh - 300px),850px);object-fit:contain;background:#050910}
+.caption{gap:22px;min-height:101px;padding:15px 0}
+.caption .index{align-self:stretch;display:flex;flex-direction:column;justify-content:center;white-space:nowrap;color:var(--gold);font:16px ui-monospace,SFMono-Regular,monospace;letter-spacing:.08em}
+.index small{margin-top:7px;font-size:12px;color:#a8b6ca;letter-spacing:0}
+h2{font-size:clamp(20px,2vw,27px);font-weight:570;letter-spacing:-.03em;line-height:1.18}
+p{font-size:14.5px;color:#bec9dc;margin-top:5px}
+.controls{margin-left:auto;gap:10px}
+button{padding:0;border:0;background:transparent}
+.controls button{border:1px solid #536076;border-radius:50%;width:42px;height:42px;font:23px/1 system-ui;display:grid;place-items:center}
+.controls button:hover{background:#2d3543}
+#strip{display:flex;gap:6px;overflow:auto;scrollbar-width:thin;padding:4px 0 9px;scrollbar-color:#435066 transparent}
+#strip button{position:relative;flex:none;display:block;width:95px;height:61px;border-radius:4px;border:2px solid transparent;overflow:hidden;opacity:.68}
+#strip button:hover{opacity:1}
+#strip [aria-current=true]{opacity:1; border-color:var(--gold)}
+#strip img{width:100%;height:100%;object-fit:cover}
+footer{gap:17px;flex-wrap:wrap;justify-content:space-between;color:#9dacc2;font-size:12px;margin-top:10px}
+footer a{color:#c3d2eb}
+:focus-visible{outline:2px solid white;outline-offset:2px}
+@media(max-width:740px){
+header{min-height:76px;flex-wrap:wrap;padding:8px 0}nav{gap:16px;font-size:13px}h1{width:100%}
+#screen{height:56vw;min-height:0}
+.caption{display:grid;grid-template-columns:1fr auto;gap:10px;padding:10px 0 18px}
+.caption .index{display:flex;flex-direction:row;align-items:center;justify-content:flex-start;gap:12px}
+.index small{margin:0}
+.caption article{grid-column:1/-1;grid-row:2;min-height:105px}
+p{font-size:14px}.controls button{width:36px;height:36px}
+footer{gap:7px}
+}
+</style></head>
+<body><main>
+<header><h1><b>尖沙咀</b>Как строился Цим Ша Цуй</h1>
+<nav><a href="compare.html">Сравнить с картой</a><a href="district.mp4">Видео · 15 с</a><a href="../Ptica.html">Лететь ↗</a></nav></header>
+<section class="view"><img id="screen" alt=""></section>
+<section class="caption">
+<div class="index"><span id="counter"></span><small id="elapsed"></small></div>
+<article aria-live="polite"><h2></h2><p></p></article>
+<div class="controls"><button aria-label="Предыдущий кадр" id="prev">←</button><button aria-label="Следующий кадр" id="next">→</button></div>
+</section>
+<div id="strip" aria-label="Этапы работы"><!--FRAMES--></div>
+<footer><span>Кадры из игры каждые 10 минут · 27 декабря 2026</span><span>© HKSAR Government · Lands Department · CSDI Portal · © OpenStreetMap contributors · Mapzen Terrain</span></footer>
+</main>
+<script>
+const q=s=>document.querySelector(s),strip=q('#strip'),frames=[...strip.children],screenImage=q('#screen')
+const two=n=>String(n).padStart(2,'0')
+let index=0
+function show(i){
+ index=(i+frames.length)%frames.length
+ const item=frames[index],minutes=(index+1)*10
+ for(const el of frames)el.setAttribute('aria-current',String(item===el))
+ screenImage.src=item.firstChild.src
+ screenImage.alt=q('h2').textContent=item.title
+ q('p').textContent=item.dataset.note
+ q('#counter').textContent=two(index+1)+' / '+frames.length
+ q('#elapsed').textContent='+'+Math.floor(minutes/60)+' ч '+two(minutes%60)+' мин'
+ strip.scrollLeft=item.offsetLeft-strip.offsetLeft-(strip.clientWidth-item.offsetWidth)/2
+}
+q('#next').onclick=()=>show(index+1)
+q('#prev').onclick=()=>show(index-1)
+frames.forEach((el,i)=>el.onclick=()=>show(i))
+document.addEventListener('keydown',e=>{
+ const i={ArrowLeft:index-1,ArrowRight:index+1,Home:0,End:frames.length-1}[e.key]
+ if(i===undefined)return
+ e.preventDefault();show(i)
+})
+show(frames.length-1)
+</script></body></html>

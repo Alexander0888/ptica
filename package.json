@@ -1,0 +1,30 @@
+{
+  "name": "ptica-hong-kong",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "test": "node --test test/*.test.js",
+    "preview": "vite preview --host 127.0.0.1",
+    "capture": "node tools/capture.js",
+    "verify": "node tools/verify.js",
+    "bench": "node tools/bench.js",
+    "package": "npm run build && node tools/standalone.js",
+    "models": "python3 tools/unpack.py > data/source-list.txt && python3 tools/match.py && node tools/pack.js > data/packed.txt && tail -1 data/packed.txt && node tools/overview.js && node tools/frontage.js",
+    "survey": "node tools/survey-test.js",
+    "demo": "node tools/demo.js",
+    "audio": "node tools/audio-test.js"
+  },
+  "dependencies": {
+    "three": "0.187.0",
+    "three-mesh-bvh": "^0.9.8"
+  },
+  "devDependencies": {
+    "mp4-muxer": "^5.2.2",
+    "playwright": "1.66.0",
+    "sharp": "^0.35.6",
+    "vite": "8.4.3"
+  }
+}
