@@ -1,0 +1,73 @@
+© Government of the Hong Kong Special Administrative Region, Lands Department. Supplied through the CSDI Portal and DATA.GOV.HK. The Government and the relevant organisations retain intellectual property rights in their data and all copies. This game is an independent adaptation.
+https://portal.csdi.gov.hk/csdi-webpage/doc/TNC
+https://data.gov.hk/en/terms-and-conditions
+
+Building, 22 Dec 2026.
+https://portal.csdi.gov.hk/csdi-webpage/dataset/landsd_rcd_1637211194312_35158
+https://static.csdi.gov.hk/csdi-webpage/download/51d63757e2675874af80eef94afb6a35/geojson → data/buildings.zip
+
+© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright). Hong Kong regional extract by Geofabrik, 26 Dec 2026. Derived roads, shoreline and parks in streets.json, lanes, stops and crossings in roadmarks.json, swimming pool outlines in surface.json and derived route coordinates in timetable.json are distributed under ODbL 1.0.
+https://opendatacommons.org/licenses/odbl/1-0/
+https://download.geofabrik.de/asia/china/hong-kong-latest.osm.pbf → data/hk.pbf
+
+© Government of the Hong Kong Special Administrative Region, Lands Department. 5 m Digital Terrain Model (modified) and terrain geometry from the 3D Visualisation Map individualised models. HK1980 grid, smoothed for flight.
+https://data.gov.hk/en-data/dataset/hk-landsd-openmap-5m-grid-dtm
+https://www.landsd.gov.hk/landsd_psi_data/SMO/data/Whole_HK_DTM_5m.zip → data/hk-dtm.zip
+
+Mapzen Terrain Tiles · SRTM, GMTED, ETOPO1 · https://registry.opendata.aws/terrain-tiles/
+SRTM and GMTED2010 courtesy of the U.S. Geological Survey. ETOPO1 from the U.S. National Oceanic and Atmospheric Administration. Resampled on a 70 m grid with negative elevations clipped to sea level.
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1673/{893,894}.png → data/hill-{893,894}.png
+
+© Government of the Hong Kong Special Administrative Region, Lands Department, 3D Visualisation Map (Individualised models), downloaded via CSDI Portal. Local copies converted for the game. No government endorsement.
+https://data.gov.hk/en-data/dataset/hk-landsd-openmap-3d-visualisation-map-individualised-models
+https://portal.csdi.gov.hk/server/rest/services/common/landsd_rcd_1671676915450_88604/FeatureServer/0/query?f=geojson&geometry=114.163%2C22.292%2C114.177%2C22.303&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=SHEETNO%2CFormat_glTF&outSR=4326 → data/sheets.json
+
+The Masterpiece, 257 m (architectural height) · https://www.skyscrapercenter.com/building/the-masterpiece/747
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+MIT License
+
+Copyright (c) 2018 Garrett Johnson
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Supplementary architectural references for the locally modelled hotel and retail facades. No hotel photography is embedded.
+P&T Group, Kimpton Tsim Sha Tsui Hong Kong and Mariners' Club · https://web.p-t-group.com/en/project-detail.php?projects_category_id=5&projects_id=481
+Kimpton Hong Kong, rooftop pool · https://www.kimptonhongkong.com/hotel-overview/
+South Asia Tower · https://www.leasinghub.com/building/south-asia-tower/17748
